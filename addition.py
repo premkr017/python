@@ -1,0 +1,12 @@
+a=int(input("enter first number:"));
+b=int(input("enter second number:"));
+c=int(input("enter 3rd number:"));
+d=int(input("enter 4th number:"));
+e=int(input("enter 5th number:"));
+f=int(input("enter first number:"));
+g=int(input("enter second number:"));
+h=int(input("enter 3rd number:"));
+i=int(input("enter 4th number:"));
+j=int(input("enter 5th number:"));
+k=a+b+c+d+e+f+g+h+i+j;
+print ("addition=",k);

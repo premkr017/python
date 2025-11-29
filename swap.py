@@ -1,0 +1,9 @@
+a=int(input("Enter 1st number:"));
+b=int(input("enter 2nd number:"));
+print("swap value a=",a);
+print("swap value b=",b);
+c=a;
+a=b;
+b=c;
+print("after value a=",a);
+print("after value b=",b);
